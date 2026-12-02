@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+data/chroma/
+data/wikivoyage_raw/
+traces/*.jsonl
+.streamlit/secrets.toml
