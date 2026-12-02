@@ -1,0 +1,10 @@
+[theme]
+base = "light"
+primaryColor = "#D62612"            # flag red
+backgroundColor = "#FBF5E9"         # unbleached linen, like folk embroidery cloth
+secondaryBackgroundColor = "#F3E9D2"
+textColor = "#2B2118"
+font = "sans serif"
+
+[server]
+headless = true

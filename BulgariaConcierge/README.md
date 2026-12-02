@@ -198,6 +198,20 @@ Notes on the Airbnb server:
 
 ---
 
+## The UI
+
+The Streamlit app (`app.py`, styling in `ui_theme.py`, colours in `.streamlit/config.toml`) uses the Bulgarian flag
+colours (white, green `#00966E`, red `#D62612`) on a linen background, with folk-art motifs drawn as original SVG/CSS:
+
+* **shevitsa** embroidery bands framing the hero, sidebar and city tiles, plus a faint kilim diamond pattern in the background
+* a **martenitsa** (Pizho and Penda) gently swinging in the hero, and drifting **Kazanlak rose** petals
+* a **Troyan pottery "peacock eye"** on the welcome card, with a rotating "Did you know?" fact
+* five colourful **city tiles** (one tap asks for the city's sights + live weather); on phones they become a swipeable row
+* a folk loader (hopping flag-coloured diamonds with lines like *"Pouring a cold glass of ayran…"*)
+* **martenitsa confetti** and a *"Наздраве!"* when a booking is confirmed
+
+Animations are switched off for users who set *prefers-reduced-motion*.
+
 ## Tracing
 
 Each turn gets a `run_id`. Events: `user_message`, `node_enter` / `node_exit` (with duration), `guardrail`, `route`,
